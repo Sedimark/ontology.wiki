@@ -12,16 +12,16 @@ of this class:
 
 | Property        | Namespace | Domain       | Range             | Description                                                                                                                                   |
 | --------------- | --------- | ------------ | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| identifier      | sedimark  | AiModelAsset | xsd:string        | Identifier of the Model Asset                                                                                                                 |
-| description     | sedimark  | AiModelAsset | xsd:string        | Overview description of the Model Asset                                                                                                       |
-| category        | sedimark  | AiModelAsset | xsd:string        | Type of machine learning algorithms, i.e. Supervised Learning, Unsupervised Learning, Semi-supervised learning, Reinforcement Learning        |
-| purpose         | sedimark  | AiModelAsset | xsd:string        | General purpose of the Model e.g. Classification, Natural Language Understanding, Recommendation, Forecasting, Synthetic Data Generation etc. |
-| algorithm       | sedimark  | AiModelAsset | xsd:string        | The algorithm used for the model, e.g. Neural Network,                                                                                        |
-| serialization   | sedimark  | AiModelAsset | xsd:string        | The model serving serialisation format; e.g. tensorflow, parquet, pytorch etc.                                                                |
-| version         | sedimark  | AiModelAsset | xsd:string        | The version of the Model. This is particulary important for decentralised learning                                                            |
-| execution       | sedimark  | AiModelAsset | xsd:string        | How the model will be deployed (parallel execution of the algorithms) (centralised, federated etc,)                                           |
-| size            | sedimark  | AiModelAsset | xsd:float         | memory size of the model in Gigabytes                                                                                                         |
-| modified        | sedimark  | AiModelAsset | xsd:DateTimeStamp | when the model was last modified                                                                                                              |
+| identifier      | sedimark  | AIModelAsset | xsd:string        | Identifier of the Model Asset                                                                                                                 |
+| description     | sedimark  | AIModelAsset | xsd:string        | Overview description of the Model Asset                                                                                                       |
+| category        | sedimark  | AIModelAsset | xsd:string        | Type of machine learning algorithms, i.e. Supervised Learning, Unsupervised Learning, Semi-supervised learning, Reinforcement Learning        |
+| purpose         | sedimark  | AIModelAsset | xsd:string        | General purpose of the Model e.g. Classification, Natural Language Understanding, Recommendation, Forecasting, Synthetic Data Generation etc. |
+| algorithm       | sedimark  | AIModelAsset | xsd:string        | The algorithm used for the model, e.g. Neural Network,                                                                                        |
+| serialization   | sedimark  | AIModelAsset | xsd:string        | The model serving serialisation format; e.g. tensorflow, parquet, pytorch etc.                                                                |
+| version         | sedimark  | AIModelAsset | xsd:string        | The version of the Model. This is particulary important for decentralised learning                                                            |
+| execution       | sedimark  | AIModelAsset | xsd:string        | How the model will be deployed (parallel execution of the algorithms) (centralised, federated etc,)                                           |
+| size            | sedimark  | AIModelAsset | xsd:float         | memory size of the model in Gigabytes                                                                                                         |
+| modified        | sedimark  | AIModelAsset | xsd:DateTimeStamp | when the model was last modified                                                                                                              |
 | handleStream    | sedimark  | AIModelAsset | xsd:boolean       | whether the model adapted to work with streams.                                                                                               |
 | inputFormat     | sedimark  | AIModelAsset | xsd:string        | Accepted input format for the model                                                                                                           |
 | inputParameters | sedimark  | AIModelAsset | xsd:string        | Parameters passed to the model (Stringified array)                                                                                            |
